@@ -1,0 +1,9 @@
+Como referência para nosso projeto, encontramos algumas opções que seguem com o mesmo intuito no mercado, porém com limitações. Sendo eles:
+
+• Light Phone: um celular limitado a apenas aplicativos necessários para uma vida saudável, longe de qualquer distração e redes sociais que temos em nossos celulares convencionais. Seu custo varia entre $399 a $599 dólares, que além de ter um preço elevado, seu mercado é limitado (único local de venda é em seu site oficial, com opções de entregas apenas no Estados Unidos). (https://www.thelightphone.com/)
+(Nível de Reuso: Moderado – A comparação com soluções existentes no mercado, como o Light Phone, é útil para entender as limitações de preço e distribuição, mas o contexto de mercado é mais restrito a nichos e mercados específicos.)
+
+• Minimalist Phone: um software voltado para limitar os aplicativos que o usuário escolher do seu celular Android, e além disso, trazer um visual minimalista na interface dos seus celulares Android. Infelizmente, seu uso é limitado apenas a celulares Android e, além disso, o usuário necessita pagar para usar esse software, tendo opções como R$48,99 a compra desse software ou mensalidades de R$5,49 por mês ou R$65,88 por ano. (https://www.minimalistphone.com/)
+(Nível de Reuso: Moderado – A funcionalidade de limitar aplicativos e a interface minimalista são conceitos reutilizáveis em diferentes sistemas, mas com limitações de plataforma e cobrança, o que pode restringir o seu reuso.)
+
+Percebemos que as duas opções possuem limitações de SO e financeiras, que desmotivam possíveis usuários a usarem esses produtos, produtos que dificilmente se encaixam aos mercados externos mundiais. Além também que, não fazer sentido pagar por algo que limita o uso do seu celular, já que compramos o celular sabendo que nos trará mais produtividades e benefícios.
