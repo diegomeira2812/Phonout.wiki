@@ -1,1 +1,1 @@
-![Limitador de aplicatibos](https://github.com/user-attachments/assets/9456220b-9df8-44c2-8a0d-847947101e6f)
+![image](https://github.com/user-attachments/assets/9dd88081-a473-4477-bf7e-423e763b7115)
