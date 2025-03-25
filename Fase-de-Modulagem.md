@@ -16,6 +16,3 @@
 # Controle Parental
 ![image](https://github.com/user-attachments/assets/4ec45377-55ef-49d1-9f72-d184e03c2a00)
 
-
-![image](https://github.com/user-attachments/assets/0966f6b1-8afc-45c4-9747-6fe926c0596d)
-
