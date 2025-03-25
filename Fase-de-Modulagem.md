@@ -1,8 +1,8 @@
 # Bloqueio de Aplicativos
-![image](https://github.com/diegomeira2812/Phonout/blob/main/DIAGRAMAS/bloqueideapps.png)
+![image](https://github.com/user-attachments/assets/971f7f49-d06f-472f-b1eb-7b2017d4b63a)
 
 # Limitador de Aplicativos
-![image](https://github.com/diegomeira2812/Phonout/blob/main/DIAGRAMAS/limitadordeapps.png)
+![image](https://github.com/user-attachments/assets/4fb2c5b2-eb1d-472a-821c-98701494ed47)
 
 # Relatórios de Uso
 ![image](https://github.com/user-attachments/assets/5435a35c-1d7a-47e9-854c-8527d360e160)
