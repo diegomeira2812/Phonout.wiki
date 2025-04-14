@@ -1,4 +1,3 @@
-# Histórias de usuário, Critérios de aceitação e Priorização das Histórias de Usuário
 ### HV01:
 - Como usuário, quero bloquear os aplicativos do meu celular, para evitar o uso excessivo de certos apps. 
 - Dado: Que o usuário seja identificado como usuário.
