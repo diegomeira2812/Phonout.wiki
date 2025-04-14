@@ -2,6 +2,9 @@
 ![image](https://github.com/user-attachments/assets/fbd7ca9a-3080-4310-8f36-9d2fe348c77d)
 
 Calcular os Pontos de Caso de Uso Não Ajustados:
-•	Pontos de Caso de Uso Não Ajustados: 18
-•	UAW: 5
+
+•	Pontos Não Ajustados: 18
+
+•	Pontos Não Ajustados dos Atores: 5
+
 Total: 18 + 5 = 23
