@@ -18,7 +18,7 @@ Total: 18 + 5 = 23
 ![image](https://github.com/user-attachments/assets/356717b1-446b-44f8-b21c-9e2a7378547a)
 
 ## Tabela de Riscos
-![image](https://github.com/user-attachments/assets/79fad422-128a-48f2-87b5-8a8aa2405ae4)
+![image](https://github.com/user-attachments/assets/6dddb920-3229-4cf5-bb8c-e69393c5a462)
 
 ## Cronograma
 ![image](https://github.com/user-attachments/assets/e9e3c100-cc57-440f-a2e4-30faf27ecc59)
