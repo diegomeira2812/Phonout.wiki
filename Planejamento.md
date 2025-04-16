@@ -22,3 +22,6 @@ Total: 18 + 5 = 23
 
 ## Cronograma
 ![image](https://github.com/user-attachments/assets/e9e3c100-cc57-440f-a2e4-30faf27ecc59)
+
+## KanBan
+![image](https://github.com/user-attachments/assets/0b781779-bea4-494e-8b99-2b41cafd8191)
