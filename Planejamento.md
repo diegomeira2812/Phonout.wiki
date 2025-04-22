@@ -33,7 +33,7 @@ PUC = 27.5
 
 | Total PUC| Horas/PUC | Equipe | Jornada | Valor/Hora | Tempo Total | Prazo Estimado | Custo Total |
 |----------|-----------|--------|---------|------------|-------------|----------------|-------------|
-| 27.5 | 20 horas | 4 pessoas | 8 horas por dia| R$70,00 | 550 horas | 17 dias | R$38.500,00 |
+| 27.5 | 20 horas | 4 pessoas | 8 horas por dia| R$70,00 | 660 horas | 20 dias | R$46.200,00|
 
 # Pontos por casos de uso
 ![image](https://github.com/user-attachments/assets/91944514-56c0-4b2e-b208-d61124481bd6)
