@@ -14,12 +14,16 @@
 
 ## Estimativa de Complexidade dos Casos de Uso
 
-| Caso de Uso             | Tipo de Interação | Regras de Negócio | Entidades | Tipos de Manipulação | Total PNAs |
-|-------------------------|------------------|----------------------------|----------------------|-----------------------------|--------------|
-| **Bloqueio de Aplicativos** | Média | 1 | Aplicativos | Atualizar (U) | **Média** |
-| **Definição de Tempo de Uso** | Média | 2 | Aplicativos, Configurações | Criar (C), Atualizar (U) | **Média** |
-| **Modo de Emergência** | Complexa | 1 | Aplicativos | Atualizar (U) | **Complexa** |
-| **Controle Parental** | Complexa | 2 | Usuários, Aplicativos | Criar (C), Atualizar (U) | **Complexa** |
+| Caso de Uso| Tipos de Interação | Regras de Negócio | Entidades Manipuladas | Manipulação de Dados | Total PNAs |
+|------------|--------------------|-------------------|-----------------------|----------------------|------------|
+| **Bloqueio de Aplicativos**  | Simples (API) + Complexa (GUI) | RN01  | Aplicativos   | Atualizar (U) | 9 |
+| **Definição de Tempo de Uso**| Simples (API) + Complexa (GUI) | RN02  | Aplicativos, Configurações | Criar (C), Atualizar (U) | 10 |
+| **Geração de Relatórios**    | Simples (API) + Complexa (GUI) | RN03  | Aplicativos, Dados de Uso | Ler (R) | 8 |
+| **Envio de Alertas**         | Simples (API) + Complexa (GUI) | RN04  | Notificações, Configurações | Criar (C), Ler (R) | 9 |
+| **Modo de Emergência**       | Simples (API) + Complexa (GUI) | RN05  | Aplicativos | Atualizar (U)  | 9 |
+| **Controle Parental**        | Simples (API) + Complexa (GUI) | RN06  | Usuários, Aplicativos | Criar (C), Atualizar (U) | 10 |
+
+
 
 
 ## Pontos por casos de uso
