@@ -33,7 +33,7 @@ PUC = 27.5
 
 | Total PUC| Horas/PUC | Equipe | Jornada | Valor/Hora | Tempo Total | Prazo Estimado | Custo Total |
 |----------|-----------|--------|---------|------------|-------------|----------------|-------------|
-| 27.5 | 20 horas | 4 pessoas | 8 horas por dia| R$70,00 | 660 horas | 20 dias | R$46.200,00|
+| 27.5 | 20 horas | 4 pessoas | 8 horas por dia | R$70,00 | 660 horas | 21 dias | R$55.440,00 |
 
 # Pontos por casos de uso
 ![image](https://github.com/user-attachments/assets/91944514-56c0-4b2e-b208-d61124481bd6)
@@ -75,7 +75,7 @@ Total: 18 + 5 = 23
 
 # Cronograma
 ![image](https://github.com/user-attachments/assets/e9e3c100-cc57-440f-a2e4-30faf27ecc59)
-![image](https://github.com/user-attachments/assets/5332b7bd-84f9-4995-8513-35f04861746a)
+![image](https://github.com/user-attachments/assets/d9824dce-e6ef-47a8-b327-d64adda1047f)
 
 
 # Kanban
