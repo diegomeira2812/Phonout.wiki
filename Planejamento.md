@@ -55,17 +55,21 @@ Total: 18 + 5 = 23
 ![image](https://github.com/user-attachments/assets/6dddb920-3229-4cf5-bb8c-e69393c5a462)
 
 
-| ID     | Descrição      | Fonte      | Probabilidade | Ação de Mitigação   | Aceitação    |
-|--------|----------------|------------|---------------|---------------------|--------------|
-| RISK01 | Algum membro do grupo sair do projeto | Pessoa - Equipe | Baixa  |  | Aumento de horas de trabalho |
-| RISK02 | Incompatibilidades com outros SO   | Tecnologia - Software   | Alta  | Treinamento de uma equipe multifuncional para trabalhar com outros SO | Não lançamento para essas versões   |
-| RISK03 | Falta de apoio de ONGs  | Projeto - Orçamento| Médio  |  | Fim do projeto  |
-| RISK04 | Falta de divulgação   | Projeto - Requisito     | Médio | | Renegociação com as ONGs  |
-| RISK05 | Compatibilidade com versões antigas de SO  | Tecnologia - Software   | Baixa |  | Não lançamento nessas versões  |
-| RISK06 | Violações de leis de privacidade e segurança   | Projeto - Requisito     | Médio | | Não lançamento nessas regiões  |
-| RISK07 | Preocupação com segurança dos dados do usuário | Tecnologia - Experiência| Médio  | | Adiar lançamento do projeto |
-| RISK08 | Otimização | Tecnologia - Experiência| Baixa| | Adiar lançamento do projeto |
-| RISK09 | Bom funcionamento dos recursos do Phonout  | Tecnologia - Experiência| Baixa | | Adiar lançamento do projeto  |
+# Tabela de Riscos do Projeto
+
+| ID     | Descrição | Fonte | Probabilidade | Impacto  | Ação de Mitigação |
+|--------|-----------|-------|---------------|----------|-------------------|
+| RISK01 | Algum membro do grupo sair do projeto | Pessoa - Equipe | Baixa | Médio ||
+| RISK02 | Incompatibilidades com outros SO | Tecnologia - Software | Alta | Alto | Treinamento de uma equipe multifuncional para trabalhar com outros SO |
+| RISK03 | Falta de apoio de ONGs | Projeto - Orçamento | Médio | Alto | Negociação e divulgação das ONGs apoiadoras|
+| RISK04 | Falta de divulgação | Projeto - Requisito | Médio    | Médio ||
+| RISK05 | Compatibilidade com versões antigas de SO | Tecnologia - Software   | Baixa | Médio    ||
+| RISK06 | Violações de leis de privacidade e segurança   | Projeto - Requisito  | Médio   | Alto  | Avaliar políticas de segurança ao usuário dos diversos países antes do lançamento |
+| RISK07 | Preocupação com segurança dos dados do usuário | Tecnologia - Experiência| Médio | Alto | Melhorar manutenção e segurança dos dados |
+| RISK08 | Otimização | Tecnologia - Experiência| Baixa   | Médio    ||
+| RISK09 | Bom funcionamento dos recursos do Phonout| Tecnologia - Experiência| Baixa | Médio  ||
+
+
 
 
 
