@@ -40,3 +40,7 @@
 ## Controle Parental
 ![image](https://github.com/user-attachments/assets/4ec45377-55ef-49d1-9f72-d184e03c2a00)
 
+
+# Diagrama de Casos de Uso
+
+![casosdeuso drawio (2)](https://github.com/user-attachments/assets/7886f4cd-7808-42b7-91c8-2e058475aa07)
