@@ -1,4 +1,4 @@
-#Modelo As Is
+# Modelo As Is
 
 ## Minimalist Phone
 
@@ -20,7 +20,7 @@
 * Não há recursos de controle parental;
 * Não há opção de mostrar relatórios de uso.
 
-#Modelo To Be
+# Modelo To Be
 
 ## Bloqueio de Aplicativos
 ![image](https://github.com/user-attachments/assets/971f7f49-d06f-472f-b1eb-7b2017d4b63a)
