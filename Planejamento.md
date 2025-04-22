@@ -54,6 +54,21 @@ Total: 18 + 5 = 23
 
 ## Tabela de Riscos
 ![image](https://github.com/user-attachments/assets/6dddb920-3229-4cf5-bb8c-e69393c5a462)
+# Tabela de Riscos do Projeto
+
+| ID     | Descrição      | Fonte      | Probabilidade | Ação de Mitigação   | Aceitação    |
+|--------|----------------|------------|---------------|---------------------|--------------|
+| RISK01 | Algum membro do grupo sair do projeto | Pessoa - Equipe | Baixa  |  | Aumento de horas de trabalho |
+| RISK02 | Incompatibilidades com outros SO   | Tecnologia - Software   | Alta  | Treinamento de uma equipe multifuncional para trabalhar com outros SO | Não lançamento para essas versões   |
+| RISK03 | Falta de apoio de ONGs  | Projeto - Orçamento| Médio  |  | Fim do projeto  |
+| RISK04 | Falta de divulgação   | Projeto - Requisito     | Médio | | Renegociação com as ONGs  |
+| RISK05 | Compatibilidade com versões antigas de SO  | Tecnologia - Software   | Baixa |  | Não lançamento nessas versões  |
+| RISK06 | Violações de leis de privacidade e segurança   | Projeto - Requisito     | Médio | | Não lançamento nessas regiões  |
+| RISK07 | Preocupação com segurança dos dados do usuário | Tecnologia - Experiência| Médio  | | Adiar lançamento do projeto |
+| RISK08 | Otimização | Tecnologia - Experiência| Baixa| | Adiar lançamento do projeto |
+| RISK09 | Bom funcionamento dos recursos do Phonout  | Tecnologia - Experiência| Baixa | | Adiar lançamento do projeto  |
+
+
 
 ## Cronograma
 ![image](https://github.com/user-attachments/assets/e9e3c100-cc57-440f-a2e4-30faf27ecc59)
