@@ -14,7 +14,7 @@
 
 ## Estimativa de Complexidade dos Casos de Uso
 
-| Caso de Uso| Tipos de Interação | Regras de Negócio | Entidades Manipuladas | Manipulação de Dados | Total PNAs |
+| Caso de Uso| Tipos de Interação | Regras de Negócio | Entidades Manipuladas | Manipulação de Dados | PNAs |
 |------------|--------------------|-------------------|-----------------------|----------------------|------------|
 | **Bloqueio de Aplicativos**  | Simples (API) + Complexa (GUI) | RN01  | Aplicativos   | Atualizar (U) | 9 |
 | **Definição de Tempo de Uso**| Simples (API) + Complexa (GUI) | RN02  | Aplicativos, Configurações | Criar (C), Atualizar (U) | 10 |
@@ -22,12 +22,19 @@
 | **Envio de Alertas**         | Simples (API) + Complexa (GUI) | RN04  | Notificações, Configurações | Criar (C), Ler (R) | 9 |
 | **Modo de Emergência**       | Simples (API) + Complexa (GUI) | RN05  | Aplicativos | Atualizar (U)  | 9 |
 | **Controle Parental**        | Simples (API) + Complexa (GUI) | RN06  | Usuários, Aplicativos | Criar (C), Atualizar (U) | 10 |
-
+||||||Total PNAs: 55 |
 
 ## Estimativa Baseada em PUC
 
-| Caso de Uso|
-|------------|
+PUC = (PA x DA) / 36  
+PUC = (55 * 18) / 36  
+PUC = 27.5  
+
+## Estimativas de esforço, prazo e custo
+
+| Total PUC| Horas/PUC | Equipe | Jornada | Valor/Hora | Tempo Total | Prazo Estimado | Custo Total |
+|----------|-----------|--------|---------|------------|-------------|----------------|-------------|
+| 27.5 | 20 horas | 4 pessoas | 8 horas por dia| R$70,00 | 550 horas | 17 dias | R$38.500,00 |
 
 ## Pontos por casos de uso
 ![image](https://github.com/user-attachments/assets/91944514-56c0-4b2e-b208-d61124481bd6)
@@ -50,6 +57,8 @@ Total: 18 + 5 = 23
 
 ## Cronograma
 ![image](https://github.com/user-attachments/assets/e9e3c100-cc57-440f-a2e4-30faf27ecc59)
+![image](https://github.com/user-attachments/assets/5332b7bd-84f9-4995-8513-35f04861746a)
+
 
 ## Kanban
 ![image](https://github.com/user-attachments/assets/0b781779-bea4-494e-8b99-2b41cafd8191)
