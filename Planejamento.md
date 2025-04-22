@@ -1,5 +1,7 @@
 ## Backlog
 ![image](https://github.com/user-attachments/assets/ac054291-90c6-4adc-bd15-488a72a48952)
+![image](https://github.com/user-attachments/assets/f87f1327-dcc7-4fdd-b444-963486c766b8)
+
 
 ## Pontos por casos de uso
 ![image](https://github.com/user-attachments/assets/91944514-56c0-4b2e-b208-d61124481bd6)
