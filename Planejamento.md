@@ -1,4 +1,4 @@
-## Backlog
+# Backlog
 ![image](https://github.com/user-attachments/assets/ac054291-90c6-4adc-bd15-488a72a48952)
 
 | Prioridade   | ID   | História de Usuário                         | Critérios de Aceitação                          |
@@ -11,7 +11,7 @@
 | Baixa       | HV06 | Modo de emergência para liberar apps        | Usuário bloqueado aperta botão de emergência   |
 
 
-## Estimativa de Complexidade dos Casos de Uso
+# Estimativa de Complexidade dos Casos de Uso
 
 | Caso de Uso| Tipos de Interação | Regras de Negócio | Entidades Manipuladas | Manipulação de Dados | PNAs |
 |------------|--------------------|-------------------|-----------------------|----------------------|------------|
@@ -23,19 +23,19 @@
 | **Controle Parental**        | Simples (API) + Complexa (GUI) | RN06  | Usuários, Aplicativos | Criar (C), Atualizar (U) | 10 |
 ||||||Total PNAs: 55 |
 
-## Estimativa Baseada em PUC
+# Estimativa Baseada em PUC
 
 PUC = (PA x DA) / 36  
 PUC = (55 * 18) / 36  
 PUC = 27.5  
 
-## Estimativas de esforço, prazo e custo
+# Estimativas de esforço, prazo e custo
 
 | Total PUC| Horas/PUC | Equipe | Jornada | Valor/Hora | Tempo Total | Prazo Estimado | Custo Total |
 |----------|-----------|--------|---------|------------|-------------|----------------|-------------|
 | 27.5 | 20 horas | 4 pessoas | 8 horas por dia| R$70,00 | 550 horas | 17 dias | R$38.500,00 |
 
-## Pontos por casos de uso
+# Pontos por casos de uso
 ![image](https://github.com/user-attachments/assets/91944514-56c0-4b2e-b208-d61124481bd6)
 ![image](https://github.com/user-attachments/assets/fbd7ca9a-3080-4310-8f36-9d2fe348c77d)
 
@@ -48,10 +48,10 @@ Calcular os Pontos de Caso de Uso Não Ajustados:
 Total: 18 + 5 = 23
 
 
-## Custos do projeto
+# Custos do projeto
 ![image](https://github.com/user-attachments/assets/356717b1-446b-44f8-b21c-9e2a7378547a)
 
-## Tabela de Riscos
+# Tabela de Riscos
 ![image](https://github.com/user-attachments/assets/6dddb920-3229-4cf5-bb8c-e69393c5a462)
 
 
@@ -73,10 +73,10 @@ Total: 18 + 5 = 23
 
 
 
-## Cronograma
+# Cronograma
 ![image](https://github.com/user-attachments/assets/e9e3c100-cc57-440f-a2e4-30faf27ecc59)
 ![image](https://github.com/user-attachments/assets/5332b7bd-84f9-4995-8513-35f04861746a)
 
 
-## Kanban
+# Kanban
 ![image](https://github.com/user-attachments/assets/0b781779-bea4-494e-8b99-2b41cafd8191)
