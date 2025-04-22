@@ -14,7 +14,7 @@
 
 ## Estimativa de Complexidade dos Casos de Uso
 
-| Caso de Uso             | Tipo de Interação | Regras de Negócio Envolvidas | Entidades Manipuladas | Manipulação de Dados (CRUD) | Complexidade |
+| Caso de Uso             | Tipo de Interação | Regras de Negócio | Entidades | Tipos de Manipulação | Total PNAs |
 |-------------------------|------------------|----------------------------|----------------------|-----------------------------|--------------|
 | **Bloqueio de Aplicativos** | Média | 1 | Aplicativos | Atualizar (U) | **Média** |
 | **Definição de Tempo de Uso** | Média | 2 | Aplicativos, Configurações | Criar (C), Atualizar (U) | **Média** |
