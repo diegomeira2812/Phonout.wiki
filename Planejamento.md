@@ -1,6 +1,5 @@
 ## Backlog
 ![image](https://github.com/user-attachments/assets/ac054291-90c6-4adc-bd15-488a72a48952)
-## Backlog
 
 | Prioridade   | ID   | História de Usuário                         | Critérios de Aceitação                          |
 |-------------|------|---------------------------------------------|------------------------------------------------|
@@ -54,7 +53,7 @@ Total: 18 + 5 = 23
 
 ## Tabela de Riscos
 ![image](https://github.com/user-attachments/assets/6dddb920-3229-4cf5-bb8c-e69393c5a462)
-# Tabela de Riscos do Projeto
+
 
 | ID     | Descrição      | Fonte      | Probabilidade | Ação de Mitigação   | Aceitação    |
 |--------|----------------|------------|---------------|---------------------|--------------|
