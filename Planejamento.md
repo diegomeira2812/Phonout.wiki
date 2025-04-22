@@ -24,7 +24,10 @@
 | **Controle Parental**        | Simples (API) + Complexa (GUI) | RN06  | Usuários, Aplicativos | Criar (C), Atualizar (U) | 10 |
 
 
+## Estimativa Baseada em PUC
 
+| Caso de Uso|
+|------------|
 
 ## Pontos por casos de uso
 ![image](https://github.com/user-attachments/assets/91944514-56c0-4b2e-b208-d61124481bd6)
