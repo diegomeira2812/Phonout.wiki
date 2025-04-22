@@ -1,6 +1,25 @@
 ## Backlog
 ![image](https://github.com/user-attachments/assets/ac054291-90c6-4adc-bd15-488a72a48952)
-![image](https://github.com/user-attachments/assets/f87f1327-dcc7-4fdd-b444-963486c766b8)
+## Backlog
+
+| Prioridade   | ID   | História de Usuário                         | Critérios de Aceitação                          |
+|-------------|------|---------------------------------------------|------------------------------------------------|
+| Muito Alta  | HV05 | Controle parental via senha                 | Pais limitam apps do celular do filho          |
+| Alta        | HV01 | Bloquear aplicativos                        | Usuário identificado, necessidade de bloqueio  |
+| Alta        | HV02 | Limitar tempo de uso                        | Usuário identificado, necessidade de limitar tempo |
+| Média       | HV03 | Visualizar relatórios de uso                | Usuário cria dados para o relatório            |
+| Média       | HV04 | Receber notificações de alerta              | Usuário excede limite de uso                   |
+| Baixa       | HV06 | Modo de emergência para liberar apps        | Usuário bloqueado aperta botão de emergência   |
+
+
+## Estimativa de Complexidade dos Casos de Uso
+
+| Caso de Uso             | Tipo de Interação | Regras de Negócio Envolvidas | Entidades Manipuladas | Manipulação de Dados (CRUD) | Complexidade |
+|-------------------------|------------------|----------------------------|----------------------|-----------------------------|--------------|
+| **Bloqueio de Aplicativos** | Média | 1 | Aplicativos | Atualizar (U) | **Média** |
+| **Definição de Tempo de Uso** | Média | 2 | Aplicativos, Configurações | Criar (C), Atualizar (U) | **Média** |
+| **Modo de Emergência** | Complexa | 1 | Aplicativos | Atualizar (U) | **Complexa** |
+| **Controle Parental** | Complexa | 2 | Usuários, Aplicativos | Criar (C), Atualizar (U) | **Complexa** |
 
 
 ## Pontos por casos de uso
