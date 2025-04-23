@@ -1,13 +1,12 @@
 # Backlog
-![image](https://github.com/user-attachments/assets/ac054291-90c6-4adc-bd15-488a72a48952)
 
 | Prioridade   | ID   | História de Usuário                         | Critérios de Aceitação                          |
 |-------------|------|---------------------------------------------|------------------------------------------------|
-| Muito Alta  | HV05 | Controle parental via senha                 | Pais limitam apps do celular do filho          |
 | Alta        | HV01 | Bloquear aplicativos                        | Usuário identificado, necessidade de bloqueio  |
 | Alta        | HV02 | Limitar tempo de uso                        | Usuário identificado, necessidade de limitar tempo |
 | Média       | HV03 | Visualizar relatórios de uso                | Usuário cria dados para o relatório            |
 | Média       | HV04 | Receber notificações de alerta              | Usuário excede limite de uso                   |
+| Médio       | HV05 | Controle parental via senha                 | Pais limitam apps do celular do filho          |
 | Baixa       | HV06 | Modo de emergência para liberar apps        | Usuário bloqueado aperta botão de emergência   |
 
 
@@ -35,25 +34,6 @@ PUC = 27.5
 |----------|-----------|--------|---------|------------|-------------|----------------|-------------|
 | 27.5 | 20 horas | 4 pessoas | 8 horas por dia | R$70,00 | 660 horas | 21 dias | R$55.440,00 |
 
-# Pontos por casos de uso
-![image](https://github.com/user-attachments/assets/91944514-56c0-4b2e-b208-d61124481bd6)
-![image](https://github.com/user-attachments/assets/fbd7ca9a-3080-4310-8f36-9d2fe348c77d)
-
-Calcular os Pontos de Caso de Uso Não Ajustados:
-
-•	Pontos Não Ajustados: 18
-
-•	Pontos Não Ajustados dos Atores: 5
-
-Total: 18 + 5 = 23
-
-
-# Custos do projeto
-![image](https://github.com/user-attachments/assets/356717b1-446b-44f8-b21c-9e2a7378547a)
-
-# Tabela de Riscos
-![image](https://github.com/user-attachments/assets/6dddb920-3229-4cf5-bb8c-e69393c5a462)
-
 
 # Tabela de Riscos do Projeto
 
@@ -71,10 +51,8 @@ Total: 18 + 5 = 23
 
 
 
-
-
 # Cronograma
-![image](https://github.com/user-attachments/assets/e9e3c100-cc57-440f-a2e4-30faf27ecc59)
+
 ![image](https://github.com/user-attachments/assets/d9824dce-e6ef-47a8-b327-d64adda1047f)
 
 
