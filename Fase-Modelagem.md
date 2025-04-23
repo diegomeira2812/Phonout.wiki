@@ -47,5 +47,5 @@
 
 # Regras de negócios
 
-![image](https://github.com/user-attachments/assets/519ec4b8-4120-4eb5-8fa8-b508e17aaf92)
+![image](https://github.com/user-attachments/assets/ef4e564d-9c95-40d2-ab4f-aaffea9611eb)
 
