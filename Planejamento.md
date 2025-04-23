@@ -1,14 +1,45 @@
 # Backlog
 
-| Prioridade   | ID   | História de Usuário                         | Critérios de Aceitação                          |
-|-------------|------|---------------------------------------------|------------------------------------------------|
-| Alta        | HV01 | Bloquear aplicativos                        | Usuário identificado, necessidade de bloqueio  |
-| Alta        | HV02 | Limitar tempo de uso                        | Usuário identificado, necessidade de limitar tempo |
-| Média       | HV03 | Visualizar relatórios de uso                | Usuário cria dados para o relatório            |
-| Média       | HV04 | Receber notificações de alerta              | Usuário excede limite de uso                   |
-| Médio       | HV05 | Controle parental via senha                 | Pais limitam apps do celular do filho          |
-| Baixa       | HV06 | Modo de emergência para liberar apps        | Usuário bloqueado aperta botão de emergência   |
+| Prioridade   | ID   | História de Usuário                        | 
+|-------------|------|---------------------------------------------|
+| Alta        | HV01 | Como usuário, quero bloquear os aplicativos do meu celular, para evitar o uso excessivo de certos apps.  |
+| Alta        | HV02 |Como usuário, quero limitar o tempo de uso dos aplicativos do meu celular, para evitar o uso excessivo de certos apps.|
+| Média       | HV03 |   Como usuário, quero visualizar os relatórios de uso dos aplicativos do meu celular, para acompanhar o tempo que estou passando em cada aplicativo (tempo de uso). |
+| Média       | HV04 |Como usuário, quero receber notificações, para me alertar caso o limite imposto de uso seja excedido.              | 
+| Média       | HV05 | Como pais, queremos o controle parental do aplicativo através de senha, para poder controlar o uso dos aplicativos do celular do meu filho.               |
+| Baixa       | HV06 | Como usuário, quero um modo de emergência, para caso necessite usar um aplicativo sem os seus limites impostos.       |
 
+# Critérios de Aceitação
+
+### HV01:
+- Dado: Que o usuário seja identificado como usuário.
+- Quando: Um usuário sinta a necessidade de bloquear o uso de certos apps.
+- Então: O usuário bloqueia o aplicativo desejado.
+
+### HV02:
+- Dado: Que o usuário seja identificado como usuário.
+- Quando: Um usuário sinta a necessidade de limitar o tempo de uso de certos apps.
+- Então: O usuário limita o tempo de uso do aplicativo desejado.
+
+### HV03:
+- Dado: Que o usuário use o aplicativo para ter o relatório.
+- Quando: Um usuário sinta a necessidade de visualizar seu desempenho (autocontrole).
+- Então: O usuário usa o aplicativo, assim cria os dados para o relatório.
+
+### HV04:
+- Dado: Que o usuário exceda o uso de um aplicativo.
+- Quando: Um usuário exceda o limite imposto de uso.
+- Então: O usuário recebe notificações de alerta.
+
+### HV05:
+- Dado: Que os pais queiram limitar o uso dos aplicativos dos seus filhos.
+- Quando: Os pais sentirem a necessidade de limitar os aplicativos dos seus filhos.
+- Então: Os pais limitam o tempo de uso do aplicativo desejado dos seus filhos.
+
+### HV06:
+- Dado: Que o usuário esteja limitado/bloqueado.
+- Quando: Um usuário tenha a necessidade de liberar um aplicativo.
+- Então: O usuário aperta o botão de emergência, assim liberando o uso dos aplicativos bloqueados/limitados.
 
 # Estimativa de Complexidade dos Casos de Uso
 
