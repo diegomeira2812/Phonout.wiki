@@ -46,8 +46,7 @@
 * Responsável: Diego e Rômulo
 
 # Regras para organização dos IC's no repositório do projeto
-
-### Buscamos distribuir as atividades de forma equilibrada entre os membros da equipe, permitindo que todos se envolvam com o projeto e colaborem no seu avanço. Estabelecemos que cada integrante é responsável por corrigir as tarefas que realizou.
+Buscamos distribuir as atividades de forma equilibrada entre os membros da equipe, permitindo que todos se envolvam com o projeto e colaborem no seu avanço. Estabelecemos que cada integrante é responsável por corrigir as tarefas que realizou.
 
 # Regras para o controle de mudanças e de versionamento dos IC's
-### Usamos os commits do GitHub para controlar as versões e documentar os arquivos do projeto. Além disso, aproveitamos as revisões da aba wiki, no próprio repositório, para manter as informações atualizadas e acompanhar as alterações realizadas no Phonout.
+Usamos os commits do GitHub para controlar as versões e documentar os arquivos do projeto. Além disso, aproveitamos as revisões da aba wiki, no próprio repositório, para manter as informações atualizadas e acompanhar as alterações realizadas no Phonout.
