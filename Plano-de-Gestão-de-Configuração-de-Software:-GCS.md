@@ -41,7 +41,7 @@
 * Responsável: Lucas e Rômulo
 
 ## Regras de Negócio
-* Características: Reúne os elementos que foram pedidos durante a fase de criação e construção do projeto, como o controle parental, bloqueio de apps, etc.
+* Características: Regras e condições que dizem como o sistema deve funcionar de acordo com o que o projeto precisa.
 * Descrição: São requisitos relacionados à experiência do usuário no aplicativo, ao conteúdo disponível e aos acessos permitidos no sistema.
 * Responsável: Diego e Rômulo
 
