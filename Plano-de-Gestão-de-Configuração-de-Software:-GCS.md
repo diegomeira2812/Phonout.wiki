@@ -1,11 +1,11 @@
 # Itens de Configuração (IC's) e Diretrizes para identificação
 
-## Github:
+## Github
 * Características: Nosso github é composto por um repositório com os arquivos de nosso projeto, além de uma boa descrição de cada funcionalidade de nosso aplicativo (Phonout). 
 * Descrição: O GitHub é um repositório onde a equipe armazena as informações do projeto, explicando na wiki o passo a passo de cada parte do projeto.
-* Responsável: Giovanne.
+* Responsável: Giovanne
 
-## Canva:
+## Canva
 * Características: Justificativas, Obj SMART, Benefícios, Produto, Requisitos, Stakeholders, Equipe, Premissas, Grupo de Entregas, Restrições, Riscos, Linha do tempo, Custos.
 * Descrição: O Canva é uma metodologia para organizar e resumir as informações do projeto para os interessados desde suas fase inicial até o final do projeto.
 * Responsável: Equipe
