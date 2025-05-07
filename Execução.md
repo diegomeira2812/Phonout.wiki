@@ -125,7 +125,7 @@
 ## Análise de Gaps
 
 | Serviço Candidato                | Operação Candidata          | Cenário de Reuso    |
-|----------------------------------|----------------------------------|--------------|
+|----------------------------------|-----------------------------|---------------------|
 | Bloquear Aplicativo(s)           | Mostrar tela de bloqueio de apps      | Operação realizada por um serviço.   |
 | Bloquear Aplicativo(s)           | Listar apps disponíveis para bloqueio   | Operação realizada por um serviço.   |
 | Bloquear Aplicativo(s)           | Salvar escolha dos apps selecionados para bloqueio   | Operação realizada parcialmente por um serviço.    |
