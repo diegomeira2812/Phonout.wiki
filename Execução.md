@@ -130,22 +130,22 @@
 | Bloquear Aplicativo(s)           | Listar apps disponíveis para bloqueio   | Operação realizada por um serviço.   |
 | Bloquear Aplicativo(s)           | Salvar escolha dos apps selecionados para bloqueio   | Operação realizada parcialmente por um serviço.    |
 | Bloquear Aplicativo(s)           | Salvar o tempo de bloqueio | Operação realizada por um serviço.  |
-| Bloquear Aplicativo(s)           | Bloquear o app       | Operação realizada por um serviço.   |
+| Bloquear Aplicativo(s)           | Bloquear o app       | Operação não existente.   |
 | Limitar Aplicativo(s)            | Mostrar tela de limitação de apps         | Operação realizada por um serviço.|
 | Limitar Aplicativo(s)            | Listar apps disponíveis para limitação  | Operação realizada por um serviço.    |
 | Limitar Aplicativo(s)            | Salvar escolha dos apps selecionados para limitação | Operação realizada parcialmente por um serviço. |
-| Limitar Aplicativo(s)            | Salvar tempo de uso diário do app   | Operação realizada por um serviço.  |
-| Limitar Aplicativo(s)            | Limitar o app | Operação realizada por um serviço.    |
+| Limitar Aplicativo(s)            | Salvar tempo de uso diário do app   | Operação não existente.   |
+| Limitar Aplicativo(s)            | Limitar o app | Operação não existente.     |
 | Visualizar Relatórios de Uso     | Mostrar tela de relatórios de uso  | Operação realizada por um serviço.   |
 | Visualizar Relatórios de Uso     | Listar apps que já foram usados  | Operação realizada por um serviço.  |
 | Visualizar Relatórios de Uso     | Buscar dados de tempo de uso dos apps listados | Operação realizada por um serviço.   |
-| Visualizar Relatórios de Uso     | Disponibilizar e enviar relatórios ao usuário na aba destinada       | Operação realizada por um serviço.  |
+| Visualizar Relatórios de Uso     | Disponibilizar e enviar relatórios ao usuário na aba destinada | Operação realizada por um serviço.  |
 | Notificar tempo de uso de app    | Calcular tempo de uso do app limitado em tempo real    | Operação realizada por um serviço.      |
-| Notificar tempo de uso de app    | Enviar comando ao SO do celular para gerar alerta      | Operação realizada por um serviço.   |
+| Notificar tempo de uso de app    | Enviar comando ao SO do celular para gerar alerta      | Operação não existente.    |
 | Ativar Modo de Emergência        | Enviar comando para ativar modo de emergência      | Operação não existente.      |
 | Ativar Modo de Emergência        | Desativar todas as restrições configuradas no Phonout   | Operação não existente.   |
-| Ativar Modo de Controle Parental | Mostrar campo para criar a senha    | Operação realizada por um serviço. |
-| Ativar Modo de Controle Parental | Salvar senha do admin           | Operação realizada por um serviço.   |
+| Ativar Modo de Controle Parental | Mostrar campo para criar a senha    | Operação não existente.  |
+| Ativar Modo de Controle Parental | Salvar senha do admin           | Operação não existente.    |
 | Ativar Modo de Controle Parental | Salvar escolha dos apps selecionados pelo admin     | Operação realizada por um serviço.   |
-| Ativar Modo de Controle Parental | Bloquear aplicativos com senha de admin  | Operação realizada por um serviço.   |
+| Ativar Modo de Controle Parental | Bloquear aplicativos com senha de admin  | Operação não existente.    |
 
