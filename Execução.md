@@ -1,6 +1,6 @@
-# Modelo As Is
+## Modelo As Is
 
-## Minimalist Phone
+### Minimalist Phone
 
 ![modelo AS IS drawio](https://github.com/user-attachments/assets/5bf4bb8b-5355-49b5-8370-5806529487f9)
 ### Problemas:
@@ -9,7 +9,7 @@
 * Não há opção de mostrar relatórios de uso.
 
 
-## Light Phone
+### Light Phone
 
 ![image](https://github.com/user-attachments/assets/92b71a67-b746-4f33-aa96-684043487618)
 
@@ -20,32 +20,102 @@
 * Não há recursos de controle parental;
 * Não há opção de mostrar relatórios de uso.
 
-# Modelo To Be
+## Modelo To Be
 
-## Bloqueio de Aplicativos
+### Bloqueio de Aplicativos
 ![image](https://github.com/user-attachments/assets/971f7f49-d06f-472f-b1eb-7b2017d4b63a)
 
-## Limitador de Aplicativos
+### Limitador de Aplicativos
 ![image](https://github.com/user-attachments/assets/4fb2c5b2-eb1d-472a-821c-98701494ed47)
 
-## Relatórios de Uso
+### Relatórios de Uso
 ![image](https://github.com/user-attachments/assets/5435a35c-1d7a-47e9-854c-8527d360e160)
 
-## Alertas e Notificações
+### Alertas e Notificações
 ![image](https://github.com/user-attachments/assets/f5143d78-9976-4f32-9fda-a42efb2921b1)
 
-## Modo de emergência
+### Modo de emergência
 ![image](https://github.com/user-attachments/assets/a761c698-b18c-43f1-a40b-de3218de8f4a)
 
-## Controle Parental
+### Controle Parental
 ![image](https://github.com/user-attachments/assets/4ec45377-55ef-49d1-9f72-d184e03c2a00)
 
 
-# Diagrama de Casos de Uso
+## Diagrama de Casos de Uso
 
 ![casosdeuso drawio (2)](https://github.com/user-attachments/assets/7886f4cd-7808-42b7-91c8-2e058475aa07)
 
-# Regras de negócios
+## Regras de negócios
 
 ![image](https://github.com/user-attachments/assets/d6311372-d9f7-428c-8fb5-d25512029535)
 
+# Fase de Análise
+
+## Identificação de Operações candidatas
+
+| Operações candidatas  | Modelo TO BE | Casos de uso |
+| ------------- | ------------- | ------------- |
+| Mostrar tela de bloqueio de apps | Selecionar botão de bloquear aplicativos  | Bloquear aplicativo(s)  |
+| Listar apps disponíveis para bloqueio  | Identificar aplicativos que podem ser bloqueados  | Bloquear aplicativo(s)  |
+| Salvar escolha dos apps selecionados para bloqueio  | Selecionar o aplicativo a ser bloqueado   | Bloquear aplicativo(s)  |
+| Salvar o tempo de bloqueio  | Definir o tempo de bloqueio do aplicativo  | Bloquear aplicativo(s)  |
+| Bloquear o app  | Bloquear o aplicativo selecionado  | Bloquear aplicativo(s)  |
+| Mostrar tela de limitação de apps  | Selecionar botão de limitar aplicativos  | Limitar aplicativo(s)  |
+| Listar apps disponíveis para limitação  | Identificar aplicativos que podem ser limitados  | Limitar aplicativo(s)  |
+| Salvar escolha dos apps selecionados para limitação  | Selecionar o aplicativo a ser limitados  | Limitar aplicativo(s)  |
+| Salvar tempo de uso diário do app  | Definir um tempo de uso diário do aplicativo  | Limitar aplicativo(s)  |
+| Limitar o app  | Limitar o aplicativo selecionado  | Limitar aplicativo(s)  |
+| Mostrar tela de relatórios de uso  | Selecionar a opção de visualizar relatórios  | Visualizar Relatórios de Uso  |
+| Listar apps que já foram usados  | Identificar os aplicativos que já foram usados  | Visualizar Relatórios de Uso  |
+| Buscar dados de tempo de uso dos apps listados  | Calcular tempo de uso dos aplicativos  | Visualizar Relatórios de Uso  |
+| Disponibilizar e enviar relatórios ao usuário na aba destinada  | Receber relatórios  | Visualizar Relatórios de Uso  |
+| Calcular tempo de uso do app limitado em tempo real  | Exceder o uso de um aplicativo  |   |
+| Enviar comando ao SO do celular para gerar alerta  | Enviar um alerta ao usuário  |   |
+| Enviar comando para ativar modo de emergência  | Selecionar modo de emergência  | Ativar modo de emergência  |
+| Desativar todas as restrições configuradas no Phonout  | Desbloquear todos os aplicativos limitados  | Ativar modo de emergência  |
+| Mostrar campo para criar a senha  | Criar uma senha para controle parental  | Ativar modo de controle parental  |
+| Salvar senha do admin  | Salvar a senha para o controle parental  | Ativar modo de controle parental  |
+| Salvar escolha dos apps selecionados pelo admin  | Selecionar aplicativos que deseja bloquear  | Ativar modo de controle parental  |
+| Bloquear aplicativos com senha de admin  | Bloquear aplicativo desejado com senha de controle parental | Ativar modo de controle parental  |
+
+## Agrupamento de operações candidatas
+
+| Bloquear Aplicativo(s)                          |
+|-------------------------------------------------|
+| + Mostrar tela de bloqueio de apps              |
+| + Listar apps disponíveis para bloqueio         |
+| + Salvar escolha dos apps selecionados para bloqueio  |
+| + Salvar o tempo de bloqueio                    |
+| + Bloquear o app                                |
+
+| Limitar Aplicativo(s)                           |
+|-------------------------------------------------|
+| + Mostrar tela de limitação de apps             |
+| + Listar apps disponíveis para limitação        |
+| + Salvar escolha dos apps selecionados para limitação  |
+| + Salvar tempo de uso diário do app             |
+| + Limitar o app                                 |
+
+| Visualizar Relatórios de Uso                    |
+|-------------------------------------------------|
+| + Mostrar tela de relatórios de uso             |
+| + Listar apps que já foram usados               |
+| + Buscar dados de tempo de uso dos apps listados|
+| + Disponibilizar e enviar relatórios ao usuário na aba destinada |
+
+| Notificar tempo de uso de app                     |
+|-------------------------------------------------|
+| + Calcular tempo de uso do app limitado em tempo real |
+| + Enviar comando ao SO do celular para gerar alerta      |
+
+| Ativar Modo de Emergência                       |
+|-------------------------------------------------|
+| + Enviar comando para ativar modo de emergência |
+| + Desativar todas as restrições configuradas no Phonout |
+
+| Ativar Modo de Controle Parental                |
+|-------------------------------------------------|
+| + Mostrar campo para criar a senha              |
+| + Salvar senha do admin                         |
+| + Salvar escolha dos apps selecionados pelo admin |
+| + Bloquear aplicativos com senha de admin       |
