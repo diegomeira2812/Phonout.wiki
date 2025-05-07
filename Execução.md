@@ -119,8 +119,8 @@
 | + Salvar escolha dos apps selecionados pelo admin |
 | + Bloquear aplicativos com senha de admin       |
 
-## Camada de Serviços
-![image](https://github.com/user-attachments/assets/a23ceb33-a591-4749-9cfc-4680066a85f7)
+## Camadas de Serviços
+![image](https://github.com/user-attachments/assets/41cb5e40-68a9-4eb0-afe5-bc9b4818b489)
 
 ## Análise de Gaps
 
