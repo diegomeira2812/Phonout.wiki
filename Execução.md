@@ -42,8 +42,7 @@
 
 
 ## Diagrama de Casos de Uso
-
-![casosdeuso drawio (2)](https://github.com/user-attachments/assets/7886f4cd-7808-42b7-91c8-2e058475aa07)
+![image](https://github.com/user-attachments/assets/aa775fe8-e846-4699-a925-8e9108e2d7a3)
 
 ## Regras de negócios
 
