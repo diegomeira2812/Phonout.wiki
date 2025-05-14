@@ -3,7 +3,7 @@
 ### Minimalist Phone
 ![image](https://github.com/user-attachments/assets/35807881-e596-493a-ab2a-f0d985ba1046)
 
-### Problemas:
+Problemas:
 * Necessário pagar mensalidade;
 * Não há recursos de controle parental;
 * Não há opção de mostrar relatórios de uso.
@@ -12,7 +12,7 @@
 ### Light Phone
 ![image](https://github.com/user-attachments/assets/fd24fbed-b724-45fb-a467-5e649a9d4082)
 
-### Problemas:
+Problemas:
 * Necessário adquirir o celular;
 * Dificuldade de acesso para compra;
 * Preço elevado;
