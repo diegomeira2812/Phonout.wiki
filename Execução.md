@@ -40,6 +40,20 @@
 ### Controle Parental
 ![image](https://github.com/user-attachments/assets/4ec45377-55ef-49d1-9f72-d184e03c2a00)
 
+## Detalhamento das tarefas do processo
+![image](https://github.com/user-attachments/assets/7f755d45-dad9-49d3-a3a1-2cdebf3fbec2)
+![image](https://github.com/user-attachments/assets/be0c06f8-ac25-4286-87c6-dcaf3f3cee7d)
+![image](https://github.com/user-attachments/assets/9cea62fe-6dfe-473b-baf2-85db90b5a83b)
+![image](https://github.com/user-attachments/assets/ddede690-c8a5-448b-9df4-6f6031350b61)
+![image](https://github.com/user-attachments/assets/05c67bc6-ccb0-4e1c-bd6e-6457e666ef0b)
+![image](https://github.com/user-attachments/assets/b0fd0857-9ba6-43c9-be7f-5171dcebde93)
+![image](https://github.com/user-attachments/assets/f4d2c848-9b47-435e-901a-cc7c6d43214d)
+![image](https://github.com/user-attachments/assets/552f7276-0b50-4ffb-a096-72968f4a251c)
+![image](https://github.com/user-attachments/assets/0f882050-9d85-48bb-b87f-742618ad9f93)
+![image](https://github.com/user-attachments/assets/4a303bd3-48f7-4915-8cf6-24c2fc1c2a0c)
+![image](https://github.com/user-attachments/assets/00b258cf-7bf2-47a8-9a4e-a7f962bcf169)
+![image](https://github.com/user-attachments/assets/d17d436e-0f75-4b04-9a33-64cae6fffb53)
+
 
 ## Diagrama de Casos de Uso
 ![image](https://github.com/user-attachments/assets/aa775fe8-e846-4699-a925-8e9108e2d7a3)
@@ -63,10 +77,12 @@
 ### Configurar Controle Parental
 ![image](https://github.com/user-attachments/assets/707379f4-125b-4ec5-ac25-7758475e927e)
 
-
-## Regras de negócios
-
+## Especificação das Regras de negócios
 ![image](https://github.com/user-attachments/assets/d6311372-d9f7-428c-8fb5-d25512029535)
+
+## Especificação de Requisitos não funcionais
+![image](https://github.com/user-attachments/assets/80f6e848-6320-4ea6-95bb-1f4ae87e578e)
+
 
 # Fase de Análise
 
