@@ -78,11 +78,35 @@
 ![image](https://github.com/user-attachments/assets/707379f4-125b-4ec5-ac25-7758475e927e)
 
 ## Especificação das Regras de negócios
-![image](https://github.com/user-attachments/assets/d6311372-d9f7-428c-8fb5-d25512029535)
+### RN01 — Bloqueio de Aplicativos
+- Usuário só pode bloquear aplicativos instalados e detectados no dispositivo.
+
+### RN02 — Limitador de Aplicativos
+- Usuário só pode limitar aplicativos instalados e detectados no dispositivo.
+- Tempo de uso deve ser configurado por aplicativo.
+- Ao atingir o limite de tempo, o aplicativo é automaticamente bloqueado.
+
+### RN03 — Geração de Relatórios de Uso
+- Relatórios devem conter informações diárias, semanais e mensais.
+- Devem ser exportáveis em formato PDF ou visualizados diretamente no aplicativo.
+
+### RN04 — Envio de Alertas
+- Alertas devem ser enviados quando o tempo de uso estiver próximo do limite, ou quando houver tentativa de acessar aplicativos bloqueados.
+- Usuário pode configurar o tipo e frequência dos alertas.
+
+### RN05 — Modo de Emergência
+- Modo de emergência permite o uso irrestrito de todos os aplicativos do celular, ignorando bloqueios e limites temporários.
+
+### RN06 — Controle Parental
+- Apenas usuários com perfil de administrador podem configurar o controle parental.
+- As configurações parentais não podem ser alteradas sem autenticação.
 
 ## Especificação de Requisitos não funcionais
-![image](https://github.com/user-attachments/assets/80f6e848-6320-4ea6-95bb-1f4ae87e578e)
-
+### RNF1 — Compatibilidade entre Plataformas
+- O sistema deve funcionar corretamente em diferentes sistemas operacionais e dispositivos (Android, iOS, Web).
+### RNF2 — Acessibilidade para Todos os Usuários
+- A interface deve ser acessível para pessoas com deficiência, incluindo suporte a leitores de tela, alto contraste e navegação por teclado.### RNF3 — Suporte Multilíngue
+- O sistema deve permitir a escolha do idioma, oferecendo tradução completa da interface e mensagens para diferentes idiomas.
 
 # Fase de Análise
 
