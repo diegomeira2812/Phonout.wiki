@@ -55,7 +55,7 @@ Problemas:
 | Detalhamento: | Após usuário escolher os aplicativos que deseja bloquear e definir o tempo de bloqueio, o Phonout os bloqueia |
 | Dados de saída: | Aplicativos bloqueados conforme configuração do usuário |
 
-## Limitador de Aplicativos
+### Limitador de Aplicativos
 ![image](https://github.com/user-attachments/assets/94121a9e-fefb-4099-9ed1-588e8a13435d)
 
 ### Detalhamento das tarefas do processo de Limitar Aplicativo(s)
