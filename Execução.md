@@ -44,6 +44,26 @@
 ## Diagrama de Casos de Uso
 ![image](https://github.com/user-attachments/assets/aa775fe8-e846-4699-a925-8e9108e2d7a3)
 
+## Especificação dos Casos de Uso
+### Bloquear Aplicativos
+![image](https://github.com/user-attachments/assets/ac4dcf67-d522-4cba-b136-b26a7dab4194)
+
+### Limitar Aplicativos
+![image](https://github.com/user-attachments/assets/a82edf1d-122b-4ed6-a3b8-e7681d37cccc)
+
+### Visualizar Relatórios de Uso
+![image](https://github.com/user-attachments/assets/2090d699-e66b-4fe5-81d3-01afbf09ab40)
+
+### Registrar Administrador
+![image](https://github.com/user-attachments/assets/d18728aa-ac36-4572-bbea-b2072b09ac5e)
+
+### Ativar Modo de Emergência
+![image](https://github.com/user-attachments/assets/fc6e46b0-7d68-46cf-bffa-a220a61e7cf8)
+
+### Configurar Controle Parental
+![image](https://github.com/user-attachments/assets/707379f4-125b-4ec5-ac25-7758475e927e)
+
+
 ## Regras de negócios
 
 ![image](https://github.com/user-attachments/assets/d6311372-d9f7-428c-8fb5-d25512029535)
