@@ -45,25 +45,26 @@
 
 | Caso de Uso| Tipos de Interação | Regras de Negócio | Entidades Manipuladas | Manipulação de Dados | PNAs |
 |------------|--------------------|-------------------|-----------------------|----------------------|------------|
-| **Bloqueio de Aplicativos**  | Simples (API) + Complexa (GUI) | RN01  | Aplicativos   | Atualizar (U) | 9 |
-| **Definição de Tempo de Uso**| Simples (API) + Complexa (GUI) | RN02  | Aplicativos, Configurações | Criar (C), Atualizar (U) | 10 |
-| **Geração de Relatórios**    | Simples (API) + Complexa (GUI) | RN03  | Aplicativos, Dados de Uso | Ler (R) | 8 |
-| **Envio de Alertas**         | Simples (API) + Complexa (GUI) | RN04  | Notificações, Configurações | Criar (C), Ler (R) | 9 |
-| **Modo de Emergência**       | Simples (API) + Complexa (GUI) | RN05  | Aplicativos | Atualizar (U)  | 9 |
-| **Controle Parental**        | Simples (API) + Complexa (GUI) | RN06  | Usuários, Aplicativos | Criar (C), Atualizar (U) | 10 |
-||||||Total PNAs: 55 |
+| **Bloquear Aplicativos**  | Complexa (GUI) | RN01  | 1 | Media (C) | 7 |
+| **Limitar Aplicativos**  | Complexa (GUI) | RN02  | 1 | Media (C) | 7 |
+| **Visualizar Relatorios de Uso**  | Complexa (GUI) | RN03  | 1 | Media (C) | 7 |
+| **Registrar Admin**  | Complexa (GUI) | RN06 | 1 | Media (C) | 7 |
+| **Ativar modo de emergencia**  | Complexa (GUI) | RN05  | 1 | Simples (R) | 6 |
+| **Ativar modo de Controle Parental**  | Complexa (GUI) | RN06  | 1 | Simples (R) | 6 |
+
+|Total PNAs: 40 |
 
 # Estimativa Baseada em PUC
 
 PUC = (PA x DA) / 36  
-PUC = (55 * 18) / 36  
-PUC = 27.5  
+PUC = (40 * 18) / 36  
+PUC = 20  
 
 # Estimativas de esforço, prazo e custo
 
-| Total PUC| Horas/PUC | Equipe | Jornada | Valor/Hora | Tempo Total | Prazo Estimado | Custo Total |
-|----------|-----------|--------|---------|------------|-------------|----------------|-------------|
-| 27.5 | 20 horas | 4 pessoas | 8 horas por dia | R$70,00 | 660 horas | 21 dias | R$55.440,00 |
+| Total PUC| Horas/PUC | Equipe | Jornada | Valor/Hora | Tempo Total | Prazo Estimado | Custo Total | Valor p/ cada membro |
+|----------|-----------|--------|---------|------------|-------------|----------------|-------------|----------------------|
+| 20 | 20 horas | 4 pessoas | 8 horas por dia | R$70,00 | 400 horas | 16 dias | R$35.840,00 | R$8.960,00 |
 
 
 # Tabela de Riscos do Projeto
