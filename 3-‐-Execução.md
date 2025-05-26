@@ -320,7 +320,9 @@ Problemas:
 | + Bloquear aplicativos com senha de admin       |
 
 ## Camadas de Serviços
-![image](https://github.com/user-attachments/assets/41cb5e40-68a9-4eb0-afe5-bc9b4818b489)
+
+![camadasdeservphont](https://github.com/user-attachments/assets/e0060a2b-bb41-4a8e-a96b-7c9668d98317)
+
 
 ## Análise de Gaps
 
