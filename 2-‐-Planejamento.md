@@ -93,7 +93,8 @@ PUC = 20
 
 # Cronograma
 
-![image](https://github.com/user-attachments/assets/d9824dce-e6ef-47a8-b327-d64adda1047f)
+![phontcronograma](https://github.com/user-attachments/assets/75813f1d-7cf6-4e26-a9fb-ee096b71e601)
+
 
 
 # Kanban
