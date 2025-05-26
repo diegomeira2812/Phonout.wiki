@@ -69,18 +69,26 @@ PUC = 20
 
 # Tabela de Riscos do Projeto
 
-| ID     | Descrição | Fonte | Probabilidade | Impacto  | Ação de Mitigação |
-|--------|-----------|-------|---------------|----------|-------------------|
-| RISK01 | Algum membro do grupo sair do projeto | Pessoa - Equipe | Baixa | Médio ||
-| RISK02 | Incompatibilidades com outros SO | Tecnologia - Software | Alta | Alto | Treinamento de uma equipe multifuncional para trabalhar com outros SO |
-| RISK03 | Falta de apoio de ONGs | Projeto - Orçamento | Médio | Alto | Negociação e divulgação das ONGs apoiadoras|
-| RISK04 | Falta de divulgação | Projeto - Requisito | Médio    | Médio ||
-| RISK05 | Compatibilidade com versões antigas de SO | Tecnologia - Software   | Baixa | Médio    ||
-| RISK06 | Violações de leis de privacidade e segurança   | Projeto - Requisito  | Médio   | Alto  | Avaliar políticas de segurança ao usuário dos diversos países antes do lançamento |
-| RISK07 | Preocupação com segurança dos dados do usuário | Tecnologia - Experiência| Médio | Alto | Melhorar manutenção e segurança dos dados |
-| RISK08 | Otimização | Tecnologia - Experiência| Baixa   | Médio    ||
-| RISK09 | Bom funcionamento dos recursos do Phonout| Tecnologia - Experiência| Baixa | Médio  ||
+| ID     | Descrição | Fonte | Probabilidade | Impacto  |
+|--------|-----------|-------|---------------|----------|
+| RISK01 | Algum membro do grupo sair do projeto | Pessoa - Equipe | Baixa | Médio |
+| RISK02 | Incompatibilidades com outros SO | Tecnologia - Software | Alta | Alto |
+| RISK03 | Falta de apoio de ONGs | Projeto - Orçamento | Médio | Alto |
+| RISK04 | Falta de divulgação | Projeto - Requisito | Médio    | Médio |
+| RISK05 | Compatibilidade com versões antigas de SO | Tecnologia - Software   | Baixa | Médio    |
+| RISK06 | Violações de leis de privacidade e segurança   | Projeto - Requisito  | Médio   | Alto  |
+| RISK07 | Preocupação com segurança dos dados do usuário | Tecnologia - Experiência| Médio | Alto |
+| RISK08 | Otimização | Tecnologia - Experiência| Baixa   | Médio    |
+| RISK09 | Bom funcionamento dos recursos do Phonout| Tecnologia - Experiência| Baixa | Médio  |
 
+# Planos de mitigação e contingência de riscos:
+
+| ID     | Risco | Mitigação - Probabilidade | Mitigação - Impacto | Ação de Contingência |
+|--------|-------|----------------------------|----------------------|-----------------------|
+| RISK02 | Incompatibilidades com outros SO | Treinar a equipe para desenvolver com foco em multiplataformas (Linux, Mac, Windows, etc.) e usar bibliotecas cross-platform. | Realizar testes de compatibilidade em diferentes sistemas antes do lançamento para corrigir erros e reduzir falhas ao usuário. | Adiar o lançamento em plataformas problemáticas e liberar patches/atualizações emergenciais para corrigir bugs críticos. |
+| RISK03 | Falta de apoio de ONGs | Contatar e firmar parcerias com ONGs com antecedência e oferecer contrapartidas interessantes (visibilidade, participação no projeto, etc.). | Estabelecer um plano de marketing independente, para manter o engajamento do público mesmo sem o apoio de ONGs. | Reestruturar a proposta para atrair novos apoiadores rapidamente, inclusive empresas ou influenciadores, e adaptar o orçamento ao novo cenário. |
+| RISK06 | Violações de leis de privacidade e segurança | Estudar as legislações de países-alvo (como LGPD, GDPR) e aplicar o "privacy by design" desde o início do desenvolvimento. | Implementar políticas de acesso restrito, criptografia e logs de segurança para proteger os dados, mesmo se houver falhas legais. | Contratar consultoria jurídica emergencial e aplicar hotfixes nos pontos de vulnerabilidade legal identificados. Suspender temporariamente o acesso em países com risco jurídico. |
+| RISK07 | Preocupação com segurança dos dados do usuário | Realizar campanhas de transparência com o usuário sobre como os dados são usados, e usar boas práticas de desenvolvimento seguro (OWASP, por exemplo). | Implementar backups, criptografia, autenticação forte (como MFA) e respostas rápidas a incidentes. | Criar um canal de resposta a incidentes para lidar com vazamentos e suspeitas de invasão, notificar os usuários afetados e corrigir falhas rapidamente. |
 
 
 # Cronograma
